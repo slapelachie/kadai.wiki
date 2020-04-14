@@ -9,7 +9,7 @@ KADAI is a project aimed at making theme alignment easier for the entire desktop
 The main philosophy behind KADAI is to not edit any predefined configuration files, but instead works as an extra layer to your customised layout.
 
 ## Links
-\[[Usage](Usage.md)\]
-\[[Installation](Installation.md)\]
-\[[Required Files](ExtraFiles.md)\]
-\[[Required Files - Applications](ExtraFiles-Applications.md)\]
+\[[Usage](Usage)\]
+\[[Installation](Installation)\]
+\[[Required Files](ExtraFiles)\]
+\[[Required Files - Applications](ExtraFiles-Applications)\]
